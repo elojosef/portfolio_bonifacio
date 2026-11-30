@@ -1,0 +1,580 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ginver Bonifacio | IT Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+    background: #0b1220;
+    color: #e5eaf5;
+    font-family: Arial, sans-serif;
+}
+
+:root {
+    --blue: #2589ff;
+    --orange: #ff9f43;
+    --navy: #111c30;
+}
+
+.accent { color: var(--blue); }
+
+.hero-gradient {
+    background: linear-gradient(120deg, #111c30, #142c4c, #101827);
+}
+
+.glass {
+    background: rgba(23, 38, 62, .75);
+    border: 1px solid rgba(90, 145, 210, .2);
+    backdrop-filter: blur(12px);
+}
+
+.card {
+    background: #111c30;
+    border: 1px solid #263b59;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
+    box-shadow: 0 12px 30px rgba(37,137,255,.12);
+}
+
+.blue-btn {
+    background: var(--blue);
+    color: white;
+    transition: .3s;
+}
+
+.blue-btn:hover { background: #0870e8; }
+
+.orange-text { color: var(--orange); }
+
+.section-label {
+    color: var(--orange);
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.icon-box {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: rgba(37,137,255,.12);
+    color: #55a5ff;
+    font-size: 22px;
+}
+
+.nav-link:hover { color: var(--orange); }
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="sticky top-0 z-50 glass">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <a href="#home" class="text-xl font-black text-white">
+            GINVER<span class="accent">.IT</span>
+        </a>
+
+        <nav class="hidden md:flex gap-8 text-sm font-semibold">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#responsibilities" class="nav-link">Responsibilities</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#tools" class="nav-link">Tools</a>
+            <a href="#about" class="nav-link">About Me</a>
+        </nav>
+
+        <button id="menuBtn" class="md:hidden text-white text-2xl" aria-label="Open navigation">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden px-6 pb-5 space-y-4">
+        <a href="#home" class="block">Home</a>
+        <a href="#responsibilities" class="block">Responsibilities</a>
+        <a href="#skills" class="block">Skills</a>
+        <a href="#tools" class="block">Tools</a>
+        <a href="#about" class="block">About Me</a>
+    </div>
+</header>
+
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-gradient py-24 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 items-center">
+
+        <div>
+            <p class="section-label mb-5">
+                INFORMATION TECHNOLOGY PORTFOLIO
+            </p>
+
+            <h1 class="text-5xl md:text-7xl font-black leading-tight text-white">
+                Hello, I'm
+                <span class="accent">Ginver</span>
+                Bonifacio.
+            </h1>
+
+            <h2 class="text-xl md:text-2xl mt-5 font-semibold orange-text">
+                Future IT Professional | System Administration
+            </h2>
+
+            <p class="text-slate-400 leading-relaxed mt-6 max-w-xl">
+                Welcome to my portfolio! Explore the world of system
+                administration, computer networks, hardware management,
+                and information technology. My goal is to understand
+                how technology works and how to maintain secure,
+                reliable, and efficient computer systems.
+            </p>
+
+            <div class="flex flex-wrap gap-4 mt-8">
+                <a href="#responsibilities"
+                   class="blue-btn px-7 py-3 rounded-xl font-bold">
+                    Explore Portfolio
+                    <i class="fa-solid fa-arrow-right ml-2"></i>
+                </a>
+
+                <a href="#about"
+                   class="border border-slate-500 px-7 py-3 rounded-xl hover:border-blue-400">
+                    About Me
+                </a>
+            </div>
+        </div>
+
+        <!-- TERMINAL CARD -->
+        <div class="glass rounded-3xl p-7 shadow-2xl">
+
+            <div class="flex justify-between items-center border-b border-slate-700 pb-4 mb-5">
+                <div class="flex gap-2">
+                    <span class="w-3 h-3 bg-red-400 rounded-full"></span>
+                    <span class="w-3 h-3 bg-yellow-400 rounded-full"></span>
+                    <span class="w-3 h-3 bg-green-400 rounded-full"></span>
+                </div>
+                <span class="text-xs text-blue-400 font-mono">
+                    ginver@system:~
+                </span>
+            </div>
+
+            <div class="font-mono text-sm space-y-4">
+                <p class="accent">$ whoami</p>
+                <p class="text-white">Ginver Bonifacio</p>
+
+                <p class="accent">$ role --info</p>
+                <p class="text-slate-300">Aspiring IT Professional</p>
+                <p class="text-slate-400">Field: System Administration</p>
+
+                <p class="accent">$ system --status</p>
+
+                <p class="text-green-400">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Hardware Management: ACTIVE
+                </p>
+
+                <p class="text-green-400">
+                    <i class="fa-solid fa-circle-check"></i>
+                    Network Monitoring: ACTIVE
+                </p>
+
+                <p class="text-green-400">
+                    <i class="fa-solid fa-circle-check"></i>
+                    System Security: ENABLED
+                </p>
+
+                <p class="orange-text mt-6">$ Ready to learn and grow_</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- RESPONSIBILITIES -->
+<section id="responsibilities" class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-14">
+            <p class="section-label">WHAT A SYSADMIN DOES</p>
+            <h2 class="text-4xl font-black text-white mt-3">
+                Roles & Responsibilities
+            </h2>
+            <p class="text-slate-400 mt-4">
+                Important tasks performed by a System Administrator.
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="card p-7 rounded-2xl">
+                <div class="icon-box mb-5">
+                    <i class="fa-solid fa-computer"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">01. System Maintenance</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Installs, updates, and maintains operating systems
+                    to ensure computers and servers work properly.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <div class="icon-box mb-5">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">02. Network Management</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Configures and monitors network connections to
+                    maintain stable communication between devices.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <div class="icon-box mb-5">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">03. Security Management</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Protects computer systems from malware,
+                    unauthorized access, and security threats.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <div class="icon-box mb-5">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">04. Data Backup</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Creates and manages backups to protect
+                    important files and organizational information.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <div class="icon-box mb-5">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">05. Troubleshooting</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Identifies and fixes hardware, software,
+                    and network problems.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <div class="icon-box mb-5">
+                    <i class="fa-solid fa-headset"></i>
+                </div>
+                <h3 class="font-bold text-xl mb-3">06. User Support</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Assists users with technical difficulties
+                    and provides solutions to IT-related concerns.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="py-24 px-6 bg-[#101b2d]">
+
+    <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-14">
+            <p class="section-label">MY CAPABILITIES</p>
+            <h2 class="text-4xl font-black text-white mt-3">
+                Skills & Competencies
+            </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+
+            <div class="card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold accent mb-7">
+                    <i class="fa-solid fa-code mr-2"></i>
+                    Technical Skills
+                </h3>
+
+                <div class="space-y-6">
+
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>Computer Hardware</span>
+                            <span class="orange-text">Learning</span>
+                        </div>
+                        <div class="h-2 bg-slate-700 rounded-full">
+                            <div class="h-2 bg-blue-500 rounded-full w-3/4"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>Networking Fundamentals</span>
+                            <span class="orange-text">Learning</span>
+                        </div>
+                        <div class="h-2 bg-slate-700 rounded-full">
+                            <div class="h-2 bg-blue-500 rounded-full w-2/3"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>Operating Systems</span>
+                            <span class="orange-text">Learning</span>
+                        </div>
+                        <div class="h-2 bg-slate-700 rounded-full">
+                            <div class="h-2 bg-blue-500 rounded-full w-3/4"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span>System Troubleshooting</span>
+                            <span class="orange-text">Learning</span>
+                        </div>
+                        <div class="h-2 bg-slate-700 rounded-full">
+                            <div class="h-2 bg-blue-500 rounded-full w-2/3"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="card rounded-3xl p-8">
+                <h3 class="text-2xl font-bold orange-text mb-7">
+                    <i class="fa-solid fa-user-check mr-2"></i>
+                    Professional Skills
+                </h3>
+
+                <div class="grid grid-cols-2 gap-4">
+
+                    <div class="glass p-5 rounded-xl">
+                        <i class="fa-solid fa-lightbulb accent text-2xl"></i>
+                        <h4 class="font-bold mt-3">Problem Solving</h4>
+                    </div>
+
+                    <div class="glass p-5 rounded-xl">
+                        <i class="fa-solid fa-people-group accent text-2xl"></i>
+                        <h4 class="font-bold mt-3">Teamwork</h4>
+                    </div>
+
+                    <div class="glass p-5 rounded-xl">
+                        <i class="fa-solid fa-comments accent text-2xl"></i>
+                        <h4 class="font-bold mt-3">Communication</h4>
+                    </div>
+
+                    <div class="glass p-5 rounded-xl">
+                        <i class="fa-solid fa-clock accent text-2xl"></i>
+                        <h4 class="font-bold mt-3">Time Management</h4>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- TOOLS -->
+<section id="tools" class="py-24 px-6">
+
+    <div class="max-w-7xl mx-auto">
+
+        <div class="text-center mb-14">
+            <p class="section-label">TECHNOLOGY STACK</p>
+            <h2 class="text-4xl font-black text-white mt-3">
+                System Administration Tools
+            </h2>
+            <p class="text-slate-400 mt-4">
+                Software and applications used in managing IT systems.
+            </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+            <div class="card p-7 rounded-2xl">
+                <i class="fa-brands fa-windows text-4xl text-blue-400"></i>
+                <h3 class="font-bold text-xl mt-5">Windows Server</h3>
+                <p class="text-slate-400 text-sm mt-3">
+                    Used for managing users, servers, network resources,
+                    and organizational computer systems.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <i class="fa-brands fa-linux text-4xl orange-text"></i>
+                <h3 class="font-bold text-xl mt-5">Linux / Ubuntu</h3>
+                <p class="text-slate-400 text-sm mt-3">
+                    An operating system used for server management,
+                    hosting services, and system administration.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <i class="fa-solid fa-terminal text-4xl accent"></i>
+                <h3 class="font-bold text-xl mt-5">Command Prompt</h3>
+                <p class="text-slate-400 text-sm mt-3">
+                    Used to execute commands, check configurations,
+                    and troubleshoot Windows systems.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <i class="fa-solid fa-network-wired text-4xl text-green-400"></i>
+                <h3 class="font-bold text-xl mt-5">Cisco Packet Tracer</h3>
+                <p class="text-slate-400 text-sm mt-3">
+                    Used to simulate network topologies and
+                    practice network configuration.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <i class="fa-solid fa-cubes text-4xl text-purple-400"></i>
+                <h3 class="font-bold text-xl mt-5">VirtualBox</h3>
+                <p class="text-slate-400 text-sm mt-3">
+                    Used to create and manage virtual machines
+                    for testing operating systems.
+                </p>
+            </div>
+
+            <div class="card p-7 rounded-2xl">
+                <i class="fa-solid fa-code text-4xl orange-text"></i>
+                <h3 class="font-bold text-xl mt-5">PowerShell</h3>
+                <p class="text-slate-400 text-sm mt-3">
+                    A command-line and scripting tool used to
+                    automate Windows administration tasks.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="py-24 px-6 bg-[#101b2d]">
+
+    <div class="max-w-5xl mx-auto">
+
+        <div class="glass rounded-3xl p-8 md:p-12">
+
+            <div class="flex flex-col md:flex-row items-center gap-8 border-b border-slate-700 pb-8 mb-8">
+
+                <div class="w-32 h-32 rounded-3xl bg-blue-500/20 border-2 border-blue-400 flex items-center justify-center overflow-hidden">
+
+                    <img src="profile.jpg"
+                         alt="Ginver Bonifacio"
+                         class="w-full h-full object-cover"
+                         onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+
+                    <span class="text-4xl font-black accent hidden w-full h-full items-center justify-center">
+                        GB
+                    </span>
+
+                </div>
+
+                <div class="text-center md:text-left">
+                    <p class="section-label">GET TO KNOW ME</p>
+                    <h2 class="text-3xl md:text-4xl font-black text-white mt-2">
+                        Ginver Bonifacio
+                    </h2>
+                    <p class="accent font-semibold mt-2">
+                        Information Technology Student
+                    </p>
+                    <p class="text-slate-400 text-sm mt-2">
+                        Aspiring System Administrator
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="space-y-6">
+
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        About Me
+                    </h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        Hello! I am Ginver Bonifacio, an Information
+                        Technology student interested in learning about
+                        computers, networking, system administration,
+                        and modern technology. This portfolio showcases
+                        my understanding of the roles, responsibilities,
+                        skills, and tools involved in system administration.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        My Goal
+                    </h3>
+                    <p class="text-slate-400 leading-relaxed">
+                        My goal is to continuously improve my technical
+                        knowledge and develop the skills needed to become
+                        a responsible and competent IT professional.
+                        I believe that learning, practicing, and exploring
+                        new technologies are important steps toward
+                        achieving success in the IT industry.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="py-8 px-6 text-center border-t border-slate-800">
+
+    <h3 class="text-xl font-black text-white">
+        GINVER<span class="accent">.IT</span>
+    </h3>
+
+    <p class="text-slate-500 text-sm mt-3">
+        System Administration Portfolio | Academic Project
+    </p>
+
+    <p class="text-slate-600 text-xs mt-4">
+        © 2026 Ginver Bonifacio. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+});
+
+document.querySelectorAll("#mobileMenu a").forEach(link => {
+    link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+    });
+});
+</script>
+
+</body>
+</html>
